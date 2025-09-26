@@ -1,0 +1,18 @@
+# 커널 빌드 산출물
+*.o
+*.ko
+*.mod
+*.mod.c
+*.symvers
+*.order
+*.d
+*.cmd
+
+# 빌드 디렉토리
+/build/
+/tmp/
+
+# 로그, 캐시
+*.log
+*.cache
+
